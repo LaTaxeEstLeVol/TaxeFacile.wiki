@@ -23,28 +23,19 @@
 
 ## 1.5 Qual é o diferencial do sistema?
 
-<p align="justify">Irá apresentar um conjunto de bibliotecas que auxiliaram os desenvolvedores em seus trabalhados, bem como apresentar uma pequena descrição sobre cada imposto, bem como mostrar a relação do imposto com outro, caso exista.</p>
+<p align="justify">Irá apresentar um conjunto de bibliotecas que auxiliaram os desenvolvedores em seus trabalhados, bem como apresentar uma pequena descrição sobre cada imposto, e mostrar a relação do imposto com outro, caso exista.</p>
 
 # 2. Visão da Solução
 
-| **Ao desenvolver o software** | Agendamento de reservas |
+| **Ao desenvolver o software** | TaxeFacile |
 | :--- | :--- |
-| **Será resolvido o problema da** | perda de dados e ampliação no serviço de reservas |
-| **Gerando como resultado:** | <ul><li>automatização do processo</li><li>controle de acesso ao estabelecimento</li>           <li>aumentar o conforto dos clientes</li><ul>|
+| **Será resolvido o problema de** | gasto excessivo de tempo na compreensão do cálculo de cada imposto |
+| **Gerando como resultado:** | <ul><li>maior produtividade dos desenvolvedores</li><li>entendimento básico sobre os impostos brasileiros</li><ul>|
 
 ## 2.1 O que a solução fará?
 
-<p align="justify">Fornecerá uma plataforma web personalizável que permitirá registrar um estabelecimento, o tipo de serviço prestado e a agenda de disponibilidade dos funcionários.</p>
+<p align="justify">Fornecerá um conjunto de bibliotecas que auxiliaram o desenvolvedor quando este necessitar.</p>
 
 ## 2.2 Que características e benefícios o sistema irá prever?
 
-<p align="justify">O sistema irá permitir uma melhor organização dos agendamentos e recurso alocados dentro do estabelecimento, e facilitará o agendamento dos serviços tornando-o mais interativo.</p>
-
-## 2.3 Para quem a solução irá prever benefícios?
-
-<p align="justify">A solução irá prover benefícios tanto para os clientes quanto para os donos dos estabelecimentos que optarem em utilizar o software.</p>
-
-## 2.4 Quais desempenhos (Requisitos não funcionais) a solução irá realizar?
-
-<p align="justify">Usabilidade, confiabilidade e portabilidade. </p>
-
+<p align="justify">O sistema irá permitir uma maior produtividade pelos desenvolvedores.</p>
