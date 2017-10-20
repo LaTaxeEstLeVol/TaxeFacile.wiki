@@ -2,4 +2,4 @@
 
 ***
 
-- [Documento de Visão](https://github.com/naiieandrade/2017.2-Desenho/wiki/Documento-de-Vis%C3%A3o)
+- [Documento de Visão](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Documento-de-Vis%C3%A3o)
