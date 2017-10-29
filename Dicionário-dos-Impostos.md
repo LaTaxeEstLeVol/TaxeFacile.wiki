@@ -7,14 +7,14 @@
 | Imposto sobre a Propriedade Predial e Territorial Urbana | IPTU | é o imposto que incide sobre a propriedade de qualquer tipo de imóvel, o que inclui: residências, galpões industriais, prédios comerciais e residenciais, chácaras de recreio e terrenos. |
 | Imposto Sobre Serviços | ISS | é um tributo que incide sobre empresas de todos os portes e segmentos instalados na cidade em questão. |
 
-## 2 Impostos Estaduais
+## 2. Impostos Estaduais
 
 | **Nome** | **Sigla** | **Descrição** |
 | :--- | :--- | :--- |
 | Imposto sobre a Propriedade de Veículos Automotores | IPVA | este tributo incide sobre a propriedade de veículos automotores, o que inclui carros, motos, ônibus, caminhões e outros. |
 | Impostos sobre Circulação de Mercadorias e Serviços | ICMS | é um tributo que incide sobre a renda do trabalhador brasileiro com carteira assinada. O valor é sobre o valor do salário do trabalhador e que deve ser depositado pela própria empresa. |  
 
-## 3 Impostos Federais
+## 3. Impostos Federais
 
 | **Nome** | **Sigla** | **Descrição** |
 | :--- | :--- | :--- |
