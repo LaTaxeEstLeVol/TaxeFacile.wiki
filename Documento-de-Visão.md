@@ -2,9 +2,11 @@
 
 ## 1.1 Contexto
 
-<p align="justify"> O Brasil é um dos países com a maior carga tributária do mundo e este possui diversos impostos para a manutenção do Estado como um todo. Acontece que estes impostos possuem níveis e abrangências diferentes no contexto nacional brasileiro e para com todo por possuir tantos impostos, o sistema tributário brasileiro é dividido em 3 níveis: federal,estadual e municipal.</p>
+<p align="justify"> O Brasil é um dos países com a maior carga tributária do mundo e este possui diversos impostos para a manutenção do Estado como um todo. Acontece que estes impostos possuem níveis e abrangências diferentes no contexto nacional brasileiro e para com todos. O sistema tributário brasileiro é dividido em 3 níveis: federal,estadual e municipal.</p>
 
-<p align="justify"> Os impostos de nível federal são aqueles que atingem o Distrito Federal, bem como os estados e municípios brasileiros. Os estuduais atingem o Distrito Federal, os estados e seus município. Alguns impostos estaduais são calculados com o auxílio dos impostos federais. Os impostos municipais visam atender as cidades dentro dos estados.</p>
+<p align="justify"> Os impostos de nível municipal se trata do recolhimento de cada município ou cidade demdeterminado Estado. Os estaduais são diferentes uns dos outros quanto a alíquota, entre outros, já que cada estado pode definir  e referentes a cada estado do país. Vale ressaltar que os impostos podem ser 
+
+impostos de nível federal são aqueles que atingem o Distrito Federal, bem como os estados e municípios brasileiros. Os estuduais atingem o Distrito Federal, os estados e seus município. Alguns impostos estaduais são calculados com o auxílio dos impostos federais. Os impostos municipais visam atender as cidades dentro dos estados.</p>
 
 ### 1.1.1 Qual é o problema?
 
