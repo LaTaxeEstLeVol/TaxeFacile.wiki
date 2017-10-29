@@ -12,8 +12,7 @@
 | **Nome** | **Sigla** | **Descrição** |
 | :--- | :--- | :--- |
 | Imposto sobre a Propriedade de Veículos Automotores | IPVA | este tributo incide sobre a propriedade de veículos automotores, o que inclui carros, motos, ônibus, caminhões e outros. |
-| Impostos sobre Circulação de Mercadorias e Serviços | ICMS | é um tributo que incide sobre os mais variados 
-tipos de serviços prestados em âmbito nacional – como serviços de importação, telecomunicações, transportes interestaduais ou intermunicipais, prestação de serviços e assim por diante. |
+| Impostos sobre Circulação de Mercadorias e Serviços | ICMS | é um tributo que incide sobre a renda do trabalhador brasileiro com carteira assinada. O valor é sobre o valor do salário do trabalhador e que deve ser depositado pela própria empresa. |  
 
 ## 3.0 Impostos Federais
 
