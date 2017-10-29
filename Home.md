@@ -1,6 +1,6 @@
-<p align = "justify"> O TaxeFacile possui a finalidade de facilitar o cálculo dos principais impostos cobrados no território brasileiro no âmbito federal, estual e municipal. </p>
+<p align = "justify"> O TaxeFacile possui a finalidade de facilitar o cálculo dos principais impostos cobrados no território brasileiro no âmbito Federal, Estadual e Municipal.</p>
 
-<p align = "justify">O sistema será desenvolvido durante a disciplina de Desenho de Software, do curso de Engenharia de Software da Universidade de Brasília (Faculdade do Gama). </p>
+<p align = "justify">O sistema será desenvolvido durante a disciplina de Desenho de Software, do curso de Engenharia de Software da Universidade de Brasília (Faculdade do Gama) no segundo semestre de 2017. </p>
 
 
 ## Equipe 
