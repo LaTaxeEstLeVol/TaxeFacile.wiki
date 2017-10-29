@@ -2,20 +2,11 @@
 
 ## 1.1 Contexto
 
-<p align="justify"> O Brasil é um dos países com a maior carga tributária do mundo e este possui diversos impostos para a manutenção do Estado como um todo. Estes impostos possuem níveis e abrangências diferentes no contexto brasileiro, regidos pela Constituição Federal de 1988 é que regulamenta a matéria e define os tipos de tributos e a sua competência, da União, dos Estado e do Distrito Federal e dos municípios. </p>
+<p align="justify">O Brasil é um dos países com a maior carga tributária do mundo e este possui diversos impostos para a manutenção do Estado como um todo. Estes impostos possuem níveis e abrangências diferentes no contexto brasileiro, regidos pela Constituição Federal de 1988 é que regulamenta a matéria e define os tipos de tributos e a sua competência, da União, dos Estado e do Distrito Federal e dos municípios. </p>
 
-De acordo com o governo federal, podemos denominar como "imposto" todo tipo de tributo pago por pessoas físicas ou jurídicas ao municípios, estados ou ao Estado Brasileiro propriamente dito. Esse tributo tem objetivo contribuir para a gestão saúde, educação, segurança entre outros.
+<p align="justify">De acordo com o governo federal, podemos denominar como "imposto" todo tipo de tributo pago por pessoas físicas ou jurídicas ao municípios, estados ou ao Estado Brasileiro propriamente dito. É um tributo que serve para custear parte das despesas de administração e dos investimentos do governo em obras de infraestrutura (estradas, portos, aeroportos, etc.) e serviços essenciais à população, como saúde, segurança e educação.
 
-
-parte das despesas de administração e dos investimentos do governo em obras de infraestrutura (estradas, portos, aeroportos, etc.) e serviços essenciais à população, como saúde, segurança e educação.
-
-sua competência, da União, dos Estado e do Distrito Federal e dos municípios,
-
-<p align="justify"> Os impostos de nível municipal, competência dos municípios e Distrito Federal, trata do recolhimeto de cada ou cidade/mi do seu respectivo Estado. Os estaduais são diferentes uns dos outros quanto a alíquota, entre outros, já que cada estado define tais valores e cobranças. Os impostos federais são recolhidos pela União.
-
-eferentes a cada estado do país. Vale ressaltar que os impostos podem ser 
-
-impostos de nível federal são aqueles que atingem o Distrito Federal, bem como os estados e municípios brasileiros. Os estuduais atingem o Distrito Federal, os estados e seus município. Alguns impostos estaduais são calculados com o auxílio dos impostos federais. Os impostos municipais visam atender as cidades dentro dos estados.</p>
+<p align="justify">Os impostos de nível municipal, competência dos municípios e Distrito Federal, trata do recolhimento de cada ou cidade/município do seu respectivo Estado. Os estaduais são diferentes uns dos outros quanto a alíquota, entre outros, já que cada estado define tais valores e cobranças. Os impostos federais são recolhidos pela União.</p>
 
 ### 1.1.1 Qual é o problema?
 
