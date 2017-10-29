@@ -3,7 +3,7 @@
 ## 1.1 Impostos Municipais
 
 | **Nome** | **Sigla** | **Descrição** |
-| :--- | :--- |
+| :--- | :--- | :--- |
 | **Será resolvido o problema de** | gasto excessivo de tempo na compreensão do cálculo de cada imposto | asdasdas |
 | **Gerando como resultado:** | <ul><li>maior produtividade dos desenvolvedores</li><li>entendimento básico sobre os impostos brasileiros</li><ul>| adsadsa |
 
