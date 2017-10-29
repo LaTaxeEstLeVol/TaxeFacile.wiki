@@ -2,19 +2,19 @@
 
 ## 1.1 Contexto
 
-<p align="justify">O Brasil é um dos países com a maior carga tributária do mundo e este possui diversos impostos para a manutenção do Estado como um todo. Estes impostos possuem níveis e abrangências diferentes no contexto brasileiro, regidos pela Constituição Federal de 1988 é que regulamenta a matéria e define os tipos de tributos e a sua competência, da União, dos Estado e do Distrito Federal e dos municípios. </p>
+<p align="justify"> O Brasil é um dos países com a maior carga tributária do mundo e este possui diversos impostos para a manutenção do Estado como um todo. Estes impostos possuem níveis e abrangências diferentes no contexto brasileiro, regidos pela Constituição Federal de 1988 é que regulamenta a matéria e define os tipos de tributos e a sua competência, da União, dos Estado e do Distrito Federal e dos municípios. </p>
 
-<p align="justify">De acordo com o governo federal, podemos denominar como "imposto" todo tipo de tributo pago por pessoas físicas ou jurídicas ao municípios, estados ou ao Estado Brasileiro propriamente dito. É um tributo que serve para custear parte das despesas de administração e dos investimentos do governo em obras de infraestrutura (estradas, portos, aeroportos, etc.) e serviços essenciais à população, como saúde, segurança e educação.
+<p align="justify"> De acordo com o governo federal, podemos denominar como "imposto" todo tipo de tributo pago por pessoas físicas ou jurídicas ao municípios, estados ou ao Estado Brasileiro propriamente dito. É um tributo que serve para custear parte das despesas de administração e dos investimentos do governo em obras de infraestrutura (estradas, portos, aeroportos, etc.) e serviços essenciais à população, como saúde, segurança e educação.
 
-<p align="justify">Os impostos de nível municipal, competência dos municípios e Distrito Federal, trata do recolhimento de cada ou cidade/município do seu respectivo Estado. Os estaduais são diferentes uns dos outros quanto a alíquota, entre outros, já que cada estado define tais valores e cobranças. Os impostos federais são recolhidos pela União.</p>
+<p align="justify"> Os impostos de nível municipal, competência dos municípios e Distrito Federal, trata do recolhimento de cada ou cidade/município do seu respectivo Estado. Os estaduais são diferentes uns dos outros quanto a alíquota, entre outros, já que cada estado define tais valores e cobranças. Os impostos federais são recolhidos pela União.</p>
 
 ### 1.1.1 Qual é o problema?
 
-<p align="justify"> Como dito no tópico anterior, o Brasil possui uma carga tributária muito elevada e isso se deve principalmente a quantidade de impostos que os brasileiros tem que pagar mensalmente e alguns casos até diariamente. Esses impostos possuem um certo nível de dificuldade para serem calculados devido a relação que um imposto tem com outro, bem como o cálculo que deve ser feito para se alcançar o quanto se deve pagar e não ser passado para trás pelas agências prestadoras de serviços.</p>
+<p align="justify"> Como dito no tópico anterior, o Brasil possui uma carga tributária muito elevada e isso se deve principalmente a quantidade de impostos que os brasileiros tem que pagar mensalmente e alguns casos até diariamente. Esses impostos possuem um certo nível de dificuldade para serem calculados devido a relação que um imposto tem com outro, alíquotas que variam entre estados e municípiosbem como o cálculo que deve ser feito para se alcançar o quanto se deve pagar e não ser passado para trás pelas agências prestadoras de serviços.</p>
 
 ## 1.2 O que é planejado resolver?
 
-<p align="justify"> É planejado resolver o problema de alta complexidade com que os impostos são calculados, bem como mostrar como estes são calculados de uma forma mais simplificada. Os desenvolvedores que utilizarem as bibliotecas que serão desenvolvidas poderão diminuir o esforço de ter que procurar sobre determinado imposto e apenas calcula-lo</p>
+<p align="justify"> É planejado resolver o problema de alta complexidade com que os impostos são calculados. Os desenvolvedores que utilizarem as bibliotecas que serão desenvolvidas poderão diminuir o esforço de ter que procurar sobre determinado imposto e apenas calcula-lo</p>
 
 ## 1.3 Que solução será dada ao problema?
 
@@ -44,8 +44,8 @@
 
 # Referência Bibliográfica
 
-* Silva, C. 2015 [Impostos Federais, Estaduais e Municipais](https://caaaaaaaaaaaa.jusbrasil.com.br/artigos/296223825/impostos-federais-estaduais-e-municipais). Acessado dia 29 de Outubro de 2017.
+* Silva, C. 2015. Impostos Federais, Estaduais e Municipais <https://caaaaaaaaaaaa.jusbrasil.com.br/artigos/296223825/impostos-federais-estaduais-e-municipais>. Acessado dia 29 de Outubro de 2017.
 
-* [Quais são os Impostos federais, estaduais e municipais](https://www.jornalcontabil.com.br/quais-sao-os-impostos-federais-estaduais-e-municipais/). Acessado dia 29 de Outubro de 2017.
+* Quais são os Impostos federais, estaduais e municipais <https://www.jornalcontabil.com.br/quais-sao-os-impostos-federais-estaduais-e-municipais/>. Acessado dia 29 de Outubro de 2017.
 
-* [O que são impostos?](http://www.brasil.gov.br/economia-e-emprego/2010/01/o-que-sao-os-impostos)
+* O que são impostos? <http://www.brasil.gov.br/economia-e-emprego/2010/01/o-que-sao-os-impostos>. Acessado dia 29 de Outubro de 2017.
