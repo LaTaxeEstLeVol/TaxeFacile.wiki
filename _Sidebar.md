@@ -7,7 +7,7 @@
 
 ### **Artefatos Técnicos**
 - [Diagrama de Classe](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Diagrama-de-Classe)
-- [Diagrama de Pacotes]()
+- [Diagrama de Pacotes](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Diagrama-de-Pacotes)
 
 ### **Artefatos Gerenciais**
 - [Atas de Reunião]()
