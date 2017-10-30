@@ -11,3 +11,4 @@
 
 ### **Artefatos Gerenciais**
 - [Atas de Reunião]()
+- [Gerenciamento de Mudanças e Riscos]()
