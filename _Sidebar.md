@@ -6,7 +6,7 @@
 - [Dicionário de Impostos](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Dicion%C3%A1rio-dos-Impostos)
 
 ### **Artefatos Técnicos**
-- [Diagrama de Classe]()
+- [Diagrama de Classe](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Diagrama-de-Classe)
 - [Diagrama de Pacotes]()
 
 ### **Artefatos Gerenciais**
