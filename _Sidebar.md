@@ -10,5 +10,5 @@
 - [Dicionário de Impostos](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Dicion%C3%A1rio-dos-Impostos)
 
 ### **Artefatos Gerenciais**
-- [Atas de Reunião]()
-- [Gerenciamento de Mudanças e Riscos]()
+- [Atas de Reunião](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Atas-de-Reuni%C3%B5es)
+- [Mudanças e Riscos]()
