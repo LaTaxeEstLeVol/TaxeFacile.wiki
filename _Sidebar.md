@@ -1,6 +1,6 @@
 ### Desenho de Software
 
-### ***Descrição**
+### **Descrição**
 - [Home](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki)
 - [Proposta de Trabalho](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Proposta)
 
