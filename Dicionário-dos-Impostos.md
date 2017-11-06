@@ -27,4 +27,12 @@
 | Fundo de Garantia do Tempo de Serviço | FGTS | é um tributo que incide sobre a renda do trabalhador brasileiro com carteira assinada. O valor é sobre o valor do salário do trabalhador e que deve ser depositado pela própria empresa. |
 
 
+## 4. Diagramação
+
+### Versão 0.1
+
 <img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/niveisImpostos.jpg">
+
+### Versão 0.2
+
+<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/impostos2.0.jpg">
