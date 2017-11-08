@@ -12,4 +12,4 @@
 ### **Artefatos Gerenciais**
 - [Metodologia]()
 - [Atas de Reunião](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Atas-de-Reuni%C3%B5es)
-- [Mudanças e Riscos](/LaTaxeEstLeVol/TaxeFacile/wiki/Mudan%C3%A7as-e-Riscoss)
+- [Mudanças e Riscos](/LaTaxeEstLeVol/TaxeFacile/wiki/Mudan%C3%A7as-e-Riscos)
