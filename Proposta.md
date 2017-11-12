@@ -6,6 +6,8 @@
 
 <p align="justify"> Os impostos de nível municipal, competência dos municípios e Distrito Federal, trata do recolhimento de cada ou cidade/município do seu respectivo Estado. Os estaduais são diferentes uns dos outros quanto a alíquota, entre outros, já que cada estado define tais valores e cobranças. Os impostos federais são recolhidos pela União.</p>
 
+<p align="justify"> Visto contexto acima como base, o grupo decidiu que o melhor a se fazer seria limitar o escopo do projeto para pequenas empresas. O objetivo dessa limitação foi devido ao pouco espaço de tempo entre o final do T1 e a entrega do T2 e ter um objetivo claro ajuda o desenvolvimento.</p>
+
 
 # Referência Bibliográfica
 
