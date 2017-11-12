@@ -2,15 +2,15 @@
 
 ## Versão 0.3
 
-<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDeClasse02.jpg">
-
-[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDeClasse02.jpg)
-
-## Versão 0.2
-
 <img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/impostov2.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/impostov2.png)
+
+## Versão 0.2
+
+<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDeClasse02.jpg">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDeClasse02.jpg)
 
 ## Versão 0.1
 
