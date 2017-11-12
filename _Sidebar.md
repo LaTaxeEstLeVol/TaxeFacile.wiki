@@ -10,6 +10,7 @@
 - [Dicionário de Impostos](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Dicion%C3%A1rio-dos-Impostos)
 
 ### **Artefatos Gerenciais**
+- [Política de commits e branches](/LaTaxeEstLeVol/TaxeFacile/wiki/)
 - [Metodologia](/LaTaxeEstLeVol/TaxeFacile/wiki/Metodologia)
 - [Atas de Reunião](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Atas-de-Reuni%C3%B5es)
 - [Mudanças e Riscos](/LaTaxeEstLeVol/TaxeFacile/wiki/Mudan%C3%A7as-e-Riscos)
