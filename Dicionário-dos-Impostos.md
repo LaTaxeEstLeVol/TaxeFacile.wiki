@@ -10,6 +10,9 @@
 | Programa de Integração Social | PIS | é uma contribuição social para o pagamento de abonos, seguro-desemprego e participação na receita bruta de entidades ou órgãos. |
 | Contribuição para o Financiamento de Seguridade Social | COFINS | imposto cobrado de empresas brasileiras de todos os portes e segmentos do mercado, exceto as micro e pequenas empresas. Basicamente este imposto é pago para que o governo financie a previdência e assistência social, além da saúde pública. |
 | Fundo de Garantia do Tempo de Serviço | FGTS | é um tributo que incide sobre a renda do trabalhador brasileiro com carteira assinada. O valor é sobre o valor do salário do trabalhador e que deve ser depositado pela própria empresa. |
+|Imposto de Renda de Pessoal Jurídica | IRPJ | São contribuintes do Imposto de Renda Pessoa Jurídica (IRPJ): as pessoas jurídicas; as empresas individuais. Este tributo incide sobre o lucro real, presumido, arbitrado ou nacional simples. | 
+
+
 
 
 ## 4. Diagramação
@@ -25,3 +28,8 @@
 ### Versão 0.3
 
 <img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/ImpostosMicro.jpg">
+
+## Referências
+
+[IRPJ](http://www.portaltributario.com.br/tributos/irpj.html) 
+ - http://www.portaltributario.com.br/tributos/irpj.html
