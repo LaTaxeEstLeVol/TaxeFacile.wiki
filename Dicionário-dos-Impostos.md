@@ -6,7 +6,6 @@
 | :--- | :--- | :--- |
 | Imposto Sobre Serviços | ISS | é um tributo que incide sobre empresas de todos os portes e segmentos instalados na cidade em questão. |
 | Impostos sobre Circulação de Mercadorias e Serviços | ICMS | é um tributo que incide sobre a renda do trabalhador brasileiro com carteira assinada. O valor é sobre o valor do salário do trabalhador e que deve ser depositado pela própria empresa. |  
-| Instituto Nacional do Seguro Social | INSS | é um imposto voltado sobretudo para a aposentadoria social, além da pensão de morte, auxílio doença, auxílio acidente e demais benefícios previstos na lei. |
 | Programa de Integração Social | PIS | é uma contribuição social para o pagamento de abonos, seguro-desemprego e participação na receita bruta de entidades ou órgãos. |
 | Contribuição para o Financiamento de Seguridade Social | COFINS | imposto cobrado de empresas brasileiras de todos os portes e segmentos do mercado, exceto as micro e pequenas empresas. Basicamente este imposto é pago para que o governo financie a previdência e assistência social, além da saúde pública. |
 | Fundo de Garantia do Tempo de Serviço | FGTS | é um tributo que incide sobre a renda do trabalhador brasileiro com carteira assinada. O valor é sobre o valor do salário do trabalhador e que deve ser depositado pela própria empresa. |
