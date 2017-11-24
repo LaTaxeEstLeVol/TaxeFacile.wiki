@@ -1,7 +1,12 @@
 <p align="justify"> O diagrama de classe deste projeto tem por objetivo demonstrar a estrutura do projeto por meio dos relacionamentos entre as classes. Este diagrama pode sofrer evoluções durante o projeto afim de tornar uma documentação mais útil para futuras manutenções e evoluções no código. </p>
 
-## Versão 0.4 (Versão Atual)
+## Versão 0.5 (Versão Atual)
 
+<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/Diagrama de Classe.jpg">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/DiagramadeClasse.jpg)
+
+## Versão 0.4 
 
 <img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/classev05.png">
 
