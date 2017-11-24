@@ -2,9 +2,10 @@
 
 ## Versão 0.4 (Versão Atual)
 
-<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDeClasses.jpg">
 
-[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDeClasses.jpg)
+<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/classev05.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/classev05.png)
 
 ## Versão 0.3
 
