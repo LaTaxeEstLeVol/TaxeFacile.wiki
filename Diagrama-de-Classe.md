@@ -2,7 +2,7 @@
 
 ## Versão 0.5 (Versão Atual)
 
-<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/Diagrama de Classe.jpg">
+<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/DiagramadeClasse.jpg">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/DiagramadeClasse.jpg)
 
