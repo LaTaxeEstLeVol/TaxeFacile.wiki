@@ -8,9 +8,23 @@
 4. [CSLL]()    
 5. [ICMS]()    
 
-## 1. PIS
+## 1. FGTS
 
-### 1.1 Lucro Presumido
+```java
+import controller.FGTS;
+import model.TemplateFGTS;
+
+	TemplateFGTS fgts = new FGTS();
+	fgts.setGrossSalary(10000);
+	fgts.calculeFgtsAccumulated(fgts);
+	fgts.setMonthlyDepositedAmount(10);
+	System.out.println("FGTS: " + fgts.calculeDepositedAmount(fgts));
+
+```
+
+## 2. PIS
+
+### 2.1 Lucro Presumido
 
 ```java
 import controller.PISProfitPresumedStrategy;
@@ -23,7 +37,7 @@ import model.PIS;
 
 ```
 
-### 1.2 Lucro Real
+### 2.2 Lucro Real
 
 ```java
 import controller.PISProfitRealStrategy;
@@ -37,9 +51,9 @@ import model.PIS;
 
 ```
 
-## 1. COFINS
+## 3. COFINS
 
-### 1.1 Lucro Presumido
+### 3.1 Lucro Presumido
 
 ```java
 import controller.COFINSProfitPresumedStrategy;
@@ -51,7 +65,7 @@ import model.COFINS;
 
 ```
 
-### 1.2 Lucro Real
+### 3.2 Lucro Real
 
 ```java
 import controller.COFINSProfitRealStrategy;
@@ -64,4 +78,34 @@ import model.COFINS;
 
 ```
 
-## 3. 
+## 4. CSLL
+
+### 4.1. Lucro Real
+
+```java
+import controller.CSLLProfitRealStrategy;
+import model.CSLL;
+
+	CSLL csll = new CSLLProfitRealStrategy();
+	csll.setFirstTrimester(5000);
+	csll.setSecondTrimester(5000);
+	csll.setThirdTrimester(10000);
+	csll.setFourthTrimester(10000);
+	System.out.println("CSLL: " + csll.calculeCSLL(csll));
+
+```
+
+### 4.2. Lucro Presumido
+
+```java
+import controller.CSLLProfitPresumedStrategy;
+import model.CSLL;
+
+	CSLL csll1 = new CSLLProfitPresumedStrategy();
+	csll1.setFirstTrimester(5000);
+	csll1.setSecondTrimester(5000);
+	csll1.setThirdTrimester(10000);
+	csll1.setFourthTrimester(10000);
+	System.out.println("CSLL presumido: " + csll1.calculeCSLL(csll1));
+
+```
