@@ -59,11 +59,14 @@ Para o uso dos métodos do <b>ICMS</b> será necessário adicionar no `JRE Syste
 * Conectar-se ao banco
 
 ```java
+import controller.ICMS;
+import model.TemplateICMS;
+
 	TemplateICMS icms = new ICMS();
 	icms.setStateDestiny("DF");
 	icms.setStateOrigin("DF");
 	icms.setProductValue(1000);
-	System.out.println("tenste icms " + icms.calculeDestiny(icms) + "!!");
+	System.out.println("Valor do ICMS de destino: " + icms.calculeDestiny(icms) + ".");
 ``` 
 
 
