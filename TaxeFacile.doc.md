@@ -1,3 +1,13 @@
+1. [FGTS]()    
+2. [PIS]()    
+  2.1. [Não acumulado]()    
+  2.2. [Acumulado]()  
+3. [COFINS]()    
+  3.1. [Não acumulado]()    
+  3.2. [Acumulado]()    
+4. [CSLL]()    
+5. [ICMS]()    
+
 ## 1. PIS
 
 ### 1.1 Lucro Presumido
@@ -49,7 +59,9 @@ import model.COFINS;
 
 	COFINS cofins = new COFINSProfitRealStrategy();
 	cofins.setMonthlyIncome(10000);
-
+	cofins2.setAccreditedPurchase(5000);
 	System.out.println("Valor: " + cofins.calculeCOFINS(cofins));
 
 ```
+
+## 3. 
