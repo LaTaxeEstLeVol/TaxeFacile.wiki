@@ -12,7 +12,8 @@
 ### **Arquitetura**
 
 - [Arquitetura]()
-- []()
+- [Como usar](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Como-usar)
+- [Documentação](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/TaxeFacile.doc)
 
 ### **Artefatos Gerenciais**
 - [Configuração](/LaTaxeEstLeVol/TaxeFacile/wiki/Gerenciamento-de-configura%C3%A7%C3%A3o)
