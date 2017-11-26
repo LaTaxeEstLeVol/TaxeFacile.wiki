@@ -35,29 +35,35 @@ Seguindo, selecione o botão  ```Add External JARs...``` , localize o arquivo e 
 
 ### Como usar no código
 
-Para chamar os métodos, basta instanciar o tipo do imposto, <i>settar</i> as variáveis e chamar o método que calcula o imposto. Segue o exemplo do cálculo do PIS com sabe no Lucro Presumido:
+Para chamar os métodos, basta instanciar o tipo do imposto, importar os pacotes, <i>settar</i> as variáveis e chamar o método que calcula o imposto. Segue o exemplo do cálculo do PIS com sabe no Lucro Presumido:
 
 ```java
+import controller.PISProfitPresumedStrategy;
+import model.PIS;
 
 	PIS pis = new PISProfitPresumedStrategy();
 	pis.setMonthlyIncome(10000);
 	pis.calculePIS(pis);
+	System.out.println("O valor do imposto é " + pis.calculePIS(pis) + "." );
 
+``` 
 
+Para o uso dos métodos do <b>ICMS</b> será necessário adicionar no `JRE System Library` 
+
+* mysql-connector-java-5.1.38-bin.jar ([link](https://downloads.mysql.com/archives/c-j/))
+* Criar um banco de dados com as seguintes informações localizado no arquivo: dao/ConnectionSQL.java    
+  * serverName = "localhost"     
+  * mydatabase = "TaxeFacile"    
+  * username = "root"    
+  * password = "bgatahkei"    
+* Conectar-se ao banco
+
+```java
 	TemplateICMS icms = new ICMS();
 	icms.setStateDestiny("DF");
 	icms.setStateOrigin("DF");
 	icms.setProductValue(1000);
 	System.out.println("tenste icms " + icms.calculeDestiny(icms) + "!!");
-
 ``` 
-
-
-<div style="font-size:?pt;color:?;">TEXT</div>
-
-`teste` 
-
-
-```teste```
 
 
