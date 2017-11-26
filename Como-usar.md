@@ -8,10 +8,10 @@
 
 ```Referenced Libraries > Build Path > Configure Build Path```
 
-t2
+<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/t2.png">
 
-Seguindo, selecione o botão  ```Add External JARs...``` 
+Seguindo, selecione o botão  ```Add External JARs...``` , localize o arquivo e clique em ```Apply and Close```
 
-t3
+<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/t3.png">
 
 Para usar a biblioteca do TaxeFacile,
