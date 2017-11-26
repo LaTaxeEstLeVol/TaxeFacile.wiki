@@ -11,7 +11,7 @@
 
 ### **Arquitetura**
 
-- [Arquitetura]()
+- [Arquitetura](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Arquitetura)
 - [Como usar](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Como-usar)
 - [Documentação](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/TaxeFacile.doc)
 
