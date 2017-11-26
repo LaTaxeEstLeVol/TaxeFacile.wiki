@@ -109,3 +109,16 @@ import model.CSLL;
 	System.out.println("CSLL presumido: " + csll1.calculeCSLL(csll1));
 
 ```
+
+## 5. ICMS
+
+```java
+import controller.ICMS;
+import model.TemplateICMS;
+
+	TemplateICMS icms = new ICMS();
+	icms.setStateDestiny("DF");
+	icms.setStateOrigin("DF");
+	icms.setProductValue(1000);
+	System.out.println("Valor do ICMS de destino: " + icms.calcule(icms) + ".");
+```
