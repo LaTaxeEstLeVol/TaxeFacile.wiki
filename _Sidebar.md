@@ -18,6 +18,9 @@
 
 ### Padrões utilizados
 
+- Strategy
+- Template Method
+
 
 ### **Artefatos Gerenciais**
 - [Configuração](/LaTaxeEstLeVol/TaxeFacile/wiki/Gerenciamento-de-configura%C3%A7%C3%A3o)
