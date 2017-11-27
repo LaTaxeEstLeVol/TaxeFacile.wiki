@@ -1,10 +1,4 @@
-<p align="justify"> O estilo arquitetural é como foi montada a arquitetura do projeto, bem como os padrões de projetos utilizados na elaboração do mesmo. </p>
-
-<p align="justify"> O estilo arquitetural escolhido foi o padrão MVC(model-view-controller) que é explicado na parte da <a href="https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Arquitetura">Arquitetura</a>.</p>
-
-<p align="justify"> Os padrões de projeto encontrados na elaboração do projeto <i>TaxeFacile</i> foram sobretudo o <i>Template Method</i> e o <i>Strategy</i>.
-
-## 1.0 Strategy
+## Strategy
 
 <p align="justify"> Os impostos : "PIS", "COFINS", "CSLL", e "IRPJ" foram os impostos que foram encontrados com este padrão, pois esses impostos possuem estratégias diferentes na realização do cálculo dos impostos, por tanto o <i>Strategy</i> foi o que mais se adaptou ao contexto inserido.</p>
 
