@@ -1,6 +1,6 @@
 <p align="justify"> O estilo arquitetural é como foi montada a arquitetura do projeto, bem como os padrões de projetos utilizados na elaboração do mesmo. </p>
 
-<p align="justify"> O estilo arquitetural escolhido foi o padrão MVC(model-view-controller) que é explicado na parte da ([arquitetura](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Arquitetura)). </p>
+<p align="justify"> O estilo arquitetural escolhido foi o padrão MVC(model-view-controller) que é explicado na parte da <a href="https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Arquitetura">Arquitetura</a>.</p>
 
 <p align="justify"> Os padrões de projeto encontrados na elaboração do projeto <i>TaxeFacile</i> foram sobretudo o <i>Template Method</i> e o <i>Strategy</i>.
 
