@@ -18,8 +18,8 @@
 
 ### **Padrões utilizados**
 
-- Strategy
-- Template Method
+- [Strategy](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Strategy)
+- [Template Method](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Template-Method)
 
 
 ### **Artefatos Gerenciais**
