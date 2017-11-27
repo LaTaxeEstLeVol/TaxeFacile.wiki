@@ -4,8 +4,6 @@
 
 <p align="justify"> O estilo arquitetural é como foi montada a arquitetura do projeto, bem como os padrões de projetos utilizados na elaboração do mesmo. </p>
 
-<p align="justify"> O estilo arquitetural escolhido foi o padrão MVC(model-view-controller) que é explicado na parte da <a href="https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Arquitetura">Arquitetura</a>.</p>
-
 <p align="justify"> Os padrões de projeto encontrados na elaboração do projeto <i>TaxeFacile</i> foram sobretudo o <i>Template Method</i> e o <i>Strategy</i>.
 
 ### Estilo Arquitetural
@@ -25,14 +23,15 @@
 
 ### Model View Controller
 
-<p align = "justify"> Separar dados ou lógica de negócios (Model) da interface do usuário (View) e do fluxo da aplicação (Control)
-A ideia é permitir que uma mesma lógica de negócios possa ser acessada e visualizada através de várias interfaces.
-Na arquitetura MVC, a lógica de negócios (chamaremos de Modelo) não sabe de quantas nem quais interfaces com o usuário estão exibindo seu estado.
-
+<p align = "justify"> Separar dados ou lógica de negócios (Model) da interface do usuário (View) e do fluxo da aplicação (Control). A ideia é permitir que uma mesma lógica de negócios possa ser acessada e visualizada através de várias interfaces. Na arquitetura MVC, a lógica de negócios (chamaremos de Modelo) não sabe de quantas nem quais interfaces com o usuário estão exibindo seu estado.
 
 <img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/mvc.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/mvc.png)
+
+### Arquitetura da biblioteca
+
+<p align = "justify"> Como dito anteriormente o projeto foi feito com os conceitos de arquitetura n-camadas, e o repositório atual foi realizado no padrão MVC juntamente com as camadas <i>dao</i> e <i>persistência</i>. Entretanto, só foi utilizada a camada <b>view</b> para testar visualmente os cálculos.
 
 
 ### Referência 
