@@ -6,9 +6,9 @@
 
 ### Versão 0.3 (Versão Atual)
 
-<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDePacotes0.2.jpg">
+<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDePacotes03.png">
 
-[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDePacotes0.2.jpg)
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDePacotes03.png)
 
 ### Versão 0.2 
 
