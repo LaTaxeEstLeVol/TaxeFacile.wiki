@@ -2,6 +2,8 @@
 
 <p align="justify"> O estilo arquitetural escolhido foi o padrão MVC(model-view-controller) que é explicado na parte da ([arquitetura](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Arquitetura))</p>
 
+([arquitetura](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Arquitetura))
+
 <p align="justify"> Os padrões de projeto encontrados na elaboração do projeto <i>TaxeFacile</i> foram sobretudo o <i>Template Method</i> e o <i>Strategy</i>.
 
 ## 1.0 Strategy
