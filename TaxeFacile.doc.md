@@ -10,17 +10,63 @@
 
 ## 1. FGTS
 
+### 1.1 TemplateFGTS
 ```java
-import controller.FGTS;
-import model.TemplateFGTS;
+
+public abstract class TemplateFGTS extends Tax {
+
+	private double grossSalary = 0.0;
+	private int monthsWorked = 0;
+	private double fgtsAccumulated = 0.0;
+	private double monthlyDepositedAmount = 0.0;
+
+	@Override
+	public double calcule(Tax tax) {
+		
+		TemplateFGTS fgts = (TemplateFGTS) tax;
+		calculeDepositedAmount(fgts);
+		return calculeFgtsAccumulated(fgts);
+	}
+	
+	public abstract double calculeFgtsAccumulated(TemplateFGTS fgts);
+	public abstract double calculeDepositedAmount(TemplateFGTS fgts);
+}
+```
+### 1.2 FGTS
+
+```java
+
+public class FGTS extends TemplateFGTS {
+
+	@Override
+	public double calculeDepositedAmount(TemplateFGTS fgts) {
+		
+		double aliquot = 8.0/100.0;
+		fgts.setAliquot(aliquot);
+		return fgts.getGrossSalary() * fgts.getAliquot();
+	}
+	
+	@Override
+	public double calculeFgtsAccumulated(TemplateFGTS fgts) {
+		
+		return calculeDepositedAmount(fgts) * fgts.getMonthsWorked();
+	}
+}
+```
+
+### 1.3 Como chamar o FGTS
+
+```java
 
 	TemplateFGTS fgts = new FGTS();
 	fgts.setGrossSalary(10000);
 	fgts.calculeFgtsAccumulated(fgts);
 	fgts.setMonthlyDepositedAmount(10);
-	System.out.println("FGTS: " + fgts.calculeDepositedAmount(fgts));
+	System.out.println("FGTS: " + fgts.calcule(fgts));
 
 ```
+
+
 
 ## 2. PIS
 
