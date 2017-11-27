@@ -16,7 +16,7 @@
 - [Como usar](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/Como-usar)
 - [Documentação](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/TaxeFacile.doc)
 
-### Padrões utilizados
+### **Padrões utilizados**
 
 - Strategy
 - Template Method
