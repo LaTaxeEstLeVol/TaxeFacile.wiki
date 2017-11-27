@@ -4,14 +4,20 @@
 
 ## 2. Versões do Diagrama de Pacotes
 
-### 2.1. Versão 0.1
+### Versão 0.3 (Versão Atual)
 
-<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/DiagramaDePacotes01.jpg">
+<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDePacotes03.png">
 
-[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/DiagramaDePacotes01.jpg)
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDePacotes03.png)
 
-### 2.2 Versão 0.2 (Versão Atual)
+### Versão 0.2 
 
 <img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDePacotes0.2.jpg">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/diagramaDePacotes0.2.jpg)
+
+### Versão 0.1
+
+<img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/DiagramaDePacotes01.jpg">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/DiagramaDePacotes01.jpg)
