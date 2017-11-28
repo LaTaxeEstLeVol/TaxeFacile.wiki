@@ -1,12 +1,12 @@
 ## Versão 0.1 (Versão Atual)
 
-### FGTS 
+### FGTS (Template Method)
 
 <img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/FGTS.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/FGTS.png)
 
-### PIS
+### PIS (Strategy)
 
 <img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/PIS.png">
 
