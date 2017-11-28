@@ -1,12 +1,8 @@
-1. [FGTS]()    
-2. [PIS]()    
-  2.1. [Não acumulado]()    
-  2.2. [Acumulado]()  
-3. [COFINS]()    
-  3.1. [Não acumulado]()    
-  3.2. [Acumulado]()    
-4. [CSLL]()    
-5. [ICMS]()    
+1. [FGTS](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/TaxeFacile.doc#1-fgts)    
+2. [PIS](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/TaxeFacile.doc#2-pis)     
+3. [COFINS](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/TaxeFacile.doc#3-cofins)     
+4. [CSLL](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/TaxeFacile.doc#4-csll)    
+5. [ICMS](https://github.com/LaTaxeEstLeVol/TaxeFacile/wiki/TaxeFacile.doc#5-icms)    
 
 ## 1. FGTS
 
@@ -151,7 +147,7 @@ public class PISProfitPresumedStrategy extends PIS {
 }
 ```
 
-### 2.4 Como char o PIS(separadament)
+### 2.4 Como chamar o PIS(separadamente)
 
 ```java
 import controller.PISProfitPresumedStrategy;
