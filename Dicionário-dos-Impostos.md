@@ -19,14 +19,17 @@
 ### Versão 0.1
 
 <img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/niveisImpostos.jpg">
+[imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/niveisImpostos.jpg)
 
 ### Versão 0.2
 
 <img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/impostos2.0.jpg">
+[imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/impostos2.0.jpg)
 
 ### Versão 0.3
 
 <img src="https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/ImpostosMicro.jpg">
+[imagem ampliada](https://raw.githubusercontent.com/wiki/LaTaxeEstLeVol/TaxeFacile/imgs/ImpostosMicro.jpg)
 
 ## Referências
 
