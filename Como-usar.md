@@ -9,6 +9,7 @@ Impostos calculados:
 - [x] COFINS
 - [x] CSLL
 - [x] ICMS
+- [x] IRPJ
 
 #### Ferramentas
 
